@@ -1,0 +1,6 @@
+{
+  "name": "NEXIO",
+  "description": "One Platform, All Digital Needs — Marketplace produk digital, web hosting, lowongan kerja freelance, video shorts, dan dompet digital dalam satu ekosistem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

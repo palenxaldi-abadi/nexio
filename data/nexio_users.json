@@ -1,0 +1,80 @@
+[
+  {
+    "id": "usr-b76c2bf0-2c3e-44ed-a85e-4cd8cdac0a68",
+    "name": "TesterShorts",
+    "phone": "089982247445",
+    "bio": "Member & Kreator NEXIO",
+    "status": "active",
+    "passwordSalt": "85499c0037ebb7d67ccb584e201c2b73",
+    "passwordHash": "e173f895f24473a2c5d35e9b63594a34681375ea59aa3fad403578193fd5010172c09ec88c176e6a77e477499203d577790606f2b05791bec26fbad334354c0c",
+    "walletPinEnabled": false,
+    "referralCode": "NX7445A2",
+    "referredBy": null,
+    "referralCount": 0,
+    "walletBalance": 25000,
+    "rewardPoints": 550,
+    "streakDays": 1,
+    "claimedDaily": false,
+    "transactions": [
+      {
+        "id": "trx-1797560758687-1",
+        "title": "Bonus Pendaftaran Akun NEXIO",
+        "subtitle": "Saldo awal member baru",
+        "amount": 25000,
+        "type": "credit",
+        "category": "reward",
+        "method": "NEXIO Welcome",
+        "timestamp": "Baru saja",
+        "status": "Masuk"
+      }
+    ],
+    "rewardHistory": [
+      {
+        "id": "rh-1797560758729",
+        "title": "Upload Video Shorts",
+        "timestamp": "Baru saja",
+        "displayDelta": "+ 50 Poin",
+        "isPositive": true,
+        "kind": "shorts"
+      },
+      {
+        "id": "rh-1797560758687-1",
+        "title": "Bonus Member Baru",
+        "timestamp": "Baru saja",
+        "displayDelta": "+ 500 Poin",
+        "isPositive": true,
+        "kind": "mission"
+      }
+    ],
+    "likedShortIds": [],
+    "bookmarkedShortIds": [],
+    "followedHandles": [],
+    "appliedJobIds": [],
+    "completedJobIds": [],
+    "redeemedVoucherIds": [],
+    "completedMissionIds": [],
+    "claimedAchievementIds": [],
+    "wishlistProductIds": [],
+    "orders": [],
+    "savedDestinations": [
+      {
+        "id": "dest-1797560758709",
+        "provider": "DANA",
+        "accountNumber": "089982247445",
+        "holderName": "TesterShorts"
+      }
+    ],
+    "preferences": {
+      "notifPromo": true,
+      "notifWallet": true,
+      "notifKerja": true,
+      "autoPlayShorts": true,
+      "dataSaver": false,
+      "autoAdvanceShorts": true,
+      "defaultMutedShorts": false,
+      "shortsSpeed": 1,
+      "shortsCleanMode": false
+    },
+    "createdAt": "2026-12-18T02:25:58.709Z"
+  }
+]
