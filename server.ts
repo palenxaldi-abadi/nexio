@@ -3,7 +3,6 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import dotenv from 'dotenv';
-import { createServer as createViteServer } from 'vite';
 import {
   DEFAULT_GAME_TOPUP_SETTINGS,
   INITIAL_FOLLOWER_PACKAGES,
@@ -13,8 +12,8 @@ import {
   INITIAL_PRODUCTS,
   INITIAL_SHORTS,
   INITIAL_TELECOM_PACKAGES,
-} from './src/data/mockCatalog';
-import {
+} from './src/data/mockCatalog.ts';
+import type {
   AdminAuditLog,
   AdminBroadcast,
   AdRevenueLog,
@@ -37,11 +36,11 @@ import {
   TelecomPackage,
   WalletTopUpRequest,
   WithdrawalRequest,
-} from './src/types/nexio';
+} from './src/types/nexio.ts';
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const UPLOAD_IMAGES_DIR = path.resolve(DATA_DIR, 'uploads', 'images');
@@ -7225,6 +7224,7 @@ async function startServer() {
   });
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
@@ -7243,4 +7243,7 @@ async function startServer() {
   });
 }
 
-startServer();
+startServer().catch((err) => {
+  console.error('Failed to start NEXIO server:', err);
+  process.exit(1);
+});

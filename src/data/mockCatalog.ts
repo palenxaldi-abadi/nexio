@@ -1,4 +1,4 @@
-import {
+import type {
   CategoryId,
   FollowerPackage,
   FreelanceJob,
@@ -13,7 +13,7 @@ import {
   ShortItem,
   TelecomPackage,
   WalletTransaction,
-} from '../types/nexio';
+} from '../types/nexio.ts';
 
 export interface CategoryMeta {
   id: CategoryId;

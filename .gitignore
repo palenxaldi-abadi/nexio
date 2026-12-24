@@ -1,8 +1,27 @@
+# Dependencies & build output
 node_modules/
 build/
 dist/
+server.js
 coverage/
-.DS_Store
-*.log
-.env*
+
+# Environment variables & secrets (jangan pernah upload ke GitHub)
+.env
+.env.*
 !.env.example
+
+# Runtime data & file upload pengguna (otomatis dibuat ulang saat server jalan)
+data/*.json
+data/uploads/*
+!data/.gitkeep
+
+# Screenshot referensi sementara & metadata AI Studio
+.aistudio/
+public/assets/aistudio/
+
+# OS & log files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
